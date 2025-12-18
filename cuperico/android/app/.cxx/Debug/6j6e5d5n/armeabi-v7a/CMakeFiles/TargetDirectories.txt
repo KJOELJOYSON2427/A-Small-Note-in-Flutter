@@ -1,0 +1,2 @@
+C:/Users/K Joel Joyson/OneDrive/Documents/Basic/cuperico/android/app/.cxx/Debug/6j6e5d5n/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/K Joel Joyson/OneDrive/Documents/Basic/cuperico/android/app/.cxx/Debug/6j6e5d5n/armeabi-v7a/CMakeFiles/rebuild_cache.dir
